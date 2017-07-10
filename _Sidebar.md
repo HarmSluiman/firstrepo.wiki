@@ -1,3 +1,3 @@
-[home](home)
+## [home](home)
 
-[child page](-root-child-page)
+ 1 [child page](-root-child-page)
